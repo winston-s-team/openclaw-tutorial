@@ -548,6 +548,10 @@ ls -lh ~/.openclaw/workspace/memory/
 
 详细教程：[浏览器自动化](./docs/browser-automation.md)
 
+### 5. 实战案例
+
+详细教程：[乙维斯博客运营实战](./docs/case-study-yiweisi-blog.md)
+
 ### 3. 定时任务配置
 
 详细教程：[定时任务](./docs/cron-jobs.md)
